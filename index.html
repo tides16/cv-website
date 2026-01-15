@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV Pribadi - Home</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">CV Saya</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="projects.html">Proyek</a></li>
+        <li><a href="experience.html">Pengalaman</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <img class="profile" src="images/profile.jpg" alt="Foto Profil">
+      <div>
+        <h1>Tiara Destiarani</h1>
+        <p class="subtitle">Dancer • Mahasiswa • IT Support</p>
+        <p>
+          Halo! Saya <b>Tiara Destiarani</b>. Ini adalah website CV pribadi saya.
+          Di sini ada informasi tentang saya, pengalaman, proyek, dan cara menghubungi saya.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="projects.html">Lihat Proyek</a>
+          <a class="btn btn-outline" href="contact.html">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Keahlian Utama</h2>
+        <ul class="list">
+          <li>HTML, CSS, JavaScript</li>
+          <li>Responsive Design</li>
+          <li>Git & GitHub</li>
+          <li>Basic Linux Server</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Ringkas</h2>
+        <p>
+          Saya suka membangun website yang rapi, cepat, dan mudah dipakai.
+          Fokus saya: tampilan modern + struktur kode yang jelas.
+        </p>
+        <p class="muted" id="lastUpdated"></p>
+      </div>
+
+      <div class="card">
+        <h2>Pendidikan</h2>
+        <p><b>Institut Teknologi Nasional</b> — Informatika</p>
+        <p class="muted">2024 – Sekarang</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Tiara Destiarani. All rights reserved.</p>
+      <button class="btn btn-small" id="themeBtn">Toggle Tema</button>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

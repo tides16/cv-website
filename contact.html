@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV Pribadi - Kontak</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">CV Saya</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="projects.html">Proyek</a></li>
+        <li><a href="experience.html">Pengalaman</a></li>
+        <li><a class="active" href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Kontak</h1>
+      <p>Silakan isi form di bawah ini (demo). Tombol akan menampilkan alert.</p>
+
+      <form id="contactForm" class="form">
+        <label>
+          Nama
+          <input type="text" id="name" placeholder="Nama kamu" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" placeholder="emailkamu@example.com" required>
+        </label>
+
+        <label>
+          Pesan
+          <textarea id="message" rows="5" placeholder="Tulis pesan..." required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Kirim</button>
+      </form>
+
+      <div class="card note">
+        <h2>Info</h2>
+        <p><b>Email:</b> tiararani148@gmail.com</p>
+        <p><b>Telepon:</b> 089519631156</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Tiara Destiarani.</p>
+      <button class="btn btn-small" id="themeBtn">Toggle Tema</button>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

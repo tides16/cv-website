@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV Pribadi - Proyek</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">CV Saya</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a class="active" href="projects.html">Proyek</a></li>
+        <li><a href="experience.html">Pengalaman</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Proyek</h1>
+      <p class="muted">Beberapa contoh proyek yang pernah saya kerjakan.</p>
+
+      <div class="grid">
+        <article class="card project">
+          <h2>Website Portfolio</h2>
+          <p>Website portfolio sederhana, responsive, dan cepat.</p>
+          <ul class="list">
+            <li>HTML + CSS</li>
+            <li>Responsive layout</li>
+          </ul>
+          <a class="btn btn-small" href="#">Demo</a>
+        </article>
+
+        <article class="card project">
+          <h2>To-Do List App</h2>
+          <p>Aplikasi to-do list menggunakan JavaScript + localStorage.</p>
+          <ul class="list">
+            <li>CRUD Task</li>
+            <li>Simpan otomatis</li>
+          </ul>
+          <a class="btn btn-small" href="#">Repo</a>
+        </article>
+
+        <article class="card project">
+          <h2>Landing Page</h2>
+          <p>Landing page untuk produk/jasa dengan desain modern.</p>
+          <ul class="list">
+            <li>CTA jelas</li>
+            <li>Optimasi mobile</li>
+          </ul>
+          <a class="btn btn-small" href="#">Preview</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Tiara Destiarani.</p>
+      <button class="btn btn-small" id="themeBtn">Toggle Tema</button>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
